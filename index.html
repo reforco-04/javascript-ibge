@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API IBGE</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="flex gap-4">
+        <div>
+            <label for="regioes" class="block">Regiões</label>
+            <select id="regioes" class="border" onchange="buscarEstados(event.target.value)">
+                <option disabled selected>Escolha uma região</option>
+            </select>
+        </div>
+        <div>
+            <label for="estados" class="block">Estados</label>
+            <select id="estados" class="border" onchange="buscarCidades(event.target.value)">
+                <option disabled selected>Escolha um estado</option>
+            </select>
+        </div>
+        <div>
+            <label for="cidades" class="block">Cidades</label>
+            <select id="cidades" class="border">
+                <option disabled selected>Escolha uma cidade</option>
+            </select>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
